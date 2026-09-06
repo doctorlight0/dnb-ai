@@ -327,6 +327,8 @@ async def run_evaluation(args: argparse.Namespace, records: list[dict[str, Any]]
 
         from main import app
 
+import utils.transport
+import utils.session
         transport = ASGITransport(app=app)
 
     client_kwargs: dict[str, Any] = {"base_url": args.url}
